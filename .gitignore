@@ -5,3 +5,4 @@ coverage/
 # Live creates these around a Set
 **/Backup/
 **/Ableton Project Info/
+site-dist/

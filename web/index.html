@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- connect-src 'none' makes the browser itself block any attempt to send your files anywhere. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Track Versioning: see what changed in your Ableton Live song</title>
+    <meta name="description" content="Compare two versions of an Ableton Live Set and see what changed in plain language. Your files stay on your computer." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='11' height='5' y='2' rx='1' fill='%238b8f98'/%3E%3Crect width='11' height='5' x='5' y='9' rx='1' fill='%23138a5b'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header>
+      <p class="name">Track Versioning <span>for Ableton Live</span></p>
+      <h1>What changed in your song?</h1>
+      <p class="lead">Choose two saved versions of a Live Set to see which tracks, clips, notes and knobs are different.</p>
+    </header>
+    <main>
+      <div class="zones">
+        <div class="zone" id="before-zone">
+          <input type="file" id="before-file" accept=".als" multiple aria-describedby="before-name" />
+          <label for="before-file">Older version</label>
+          <span id="before-name">Drop an .als file, or click to choose</span>
+        </div>
+        <div class="zone" id="after-zone">
+          <input type="file" id="after-file" accept=".als" multiple aria-describedby="after-name" />
+          <label for="after-file">Newer version</label>
+          <span id="after-name">Drop an .als file, or click to choose</span>
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" id="example">Try an example song</button>
+        <button type="button" id="swap" class="quiet" hidden>Swap older and newer</button>
+        <p>Your files stay on your computer. Nothing is uploaded.</p>
+      </div>
+      <p id="status" class="status" role="status"></p>
+      <div id="results"></div>
+    </main>
+    <footer>
+      <p>
+        Third-party plugins only show that their settings changed, because Live stores them in a private format. Live’s own backups are in the
+        <code>Backup</code> folder next to your song, and they work here too.
+      </p>
+      <p>
+        <a href="https://github.com/ellaholl/track-versioning">Code on GitHub</a>. Not affiliated, associated, authorized, endorsed by, or in any way
+        officially connected with Ableton AG.
+      </p>
+    </footer>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
