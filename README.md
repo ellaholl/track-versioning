@@ -1,6 +1,6 @@
 # Track Versioning
 
-Version history for Ableton Live Sets: save snapshots of a song, see what changed in plain language, and restore an earlier version as a copy.
+Version history for whole songs made in Ableton Live (Live Sets, `.als` files): save snapshots of a song, see what changed in plain language, and restore an earlier version as a copy.
 
 **Status: early development.** So far it can only open a Live Set and read its contents. Snapshots, diffs and restore are not built yet.
 
@@ -17,3 +17,7 @@ npm run typecheck
 npm run lint
 npm run build
 ```
+
+## Trademarks
+
+This is an independent project. It is not affiliated, associated, authorized, endorsed by, or in any way officially connected with Ableton AG. Ableton and Live are trademarks of Ableton AG.
