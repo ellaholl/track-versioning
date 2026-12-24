@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+# Live creates these around a Set
+**/Backup/
+**/Ableton Project Info/
