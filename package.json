@@ -1,5 +1,5 @@
 {
-  "name": "live-set-history",
+  "name": "track-versioning",
   "version": "0.0.0",
   "private": true,
   "description": "Version history and readable diffs for Ableton Live Sets",

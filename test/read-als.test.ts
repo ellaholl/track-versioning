@@ -9,7 +9,7 @@ const XML = '<?xml version="1.0" encoding="UTF-8"?>\n<Ableton MajorVersion="5" C
 let folder: string;
 
 beforeEach(async () => {
-  folder = await mkdtemp(join(tmpdir(), "live-set-history-"));
+  folder = await mkdtemp(join(tmpdir(), "track-versioning-"));
 });
 afterEach(async () => {
   await rm(folder, { recursive: true });
